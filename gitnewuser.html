@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github</title>
+</head>
+<body>
+    <font color="yellow"><marquee><b>Hello User !</b></marquee></font>
+    <h1><font color="white" size="6"><center><b>Welcome to GitHub</b></center></font></h1>
+    <h2 id="intro"> 1. <mark>Introduction</mark>:</h2>
+    <p><b><font size="5" color="black">Git is a distributed version control software system that is capable of managing versions of source code or data. It is often used to control source code by programmers who are developing software collaboratively. It was originally created by Linus Torvalds for version control in the development of the Linux kernel.</font></b></p>
+    <h3 id="hist"><b> <font size="5">2. <mark>History</mark>:</b></font></h3>
+    <p><b><font size="5" color="black">Git was created in April 2005 by Linus Torvalds, the mastermind behind the Linux operating system, following a sudden licensing dispute that stripped the Linux kernel development team of their primary version control tool. Today, it stands as the global standard for source code management, used by over 90% of developers worldwide.</font></b></p>
+    <h4 id="ben"><b><font size="5">3. <mark>Benefits</mark>:</b></font></h4>
+    <p><b><font size="5" color="black">Git provides a decentralized, lightning-fast platform for tracking code changes and enabling seamless team collaboration. It operates as a distributed version control system, meaning every developer has a complete copy of the project history directly on their local machine.</font></b></p>
+<style>
+    body{
+        background:linear-gradient(10deg,rgb(255, 81, 0),black);
+        display:block;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100vw;
+        flex-direction: row-reverse;   
+    }
+</style>
+<script>
+document.getElementById("intro").addEventListener("click",function(){
+    console.log("Researched about GitHub Introduction !");
+});
+document.getElementById("hist").addEventListener("mouseover",function(){
+    console.log("Clicked History")
+});
+document.getElementById("ben").addEventListener("mouseover",function(){
+    console.log("Mouse over element !");
+    
+});
+</script>
+</body>
+</html>
